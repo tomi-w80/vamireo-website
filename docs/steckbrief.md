@@ -228,8 +228,8 @@ Tracking, ohne eingebundene Inhalte fremder Server (Schriften, Karten, Videos, C
 | 3 | **Quellcode**: noch kein Link. Die Website nennt die GPL und sagt, dass der Quellcode derzeit nicht öffentlich ist. |
 | 4 | **Erste Einrichtung**: wird nicht genannt; neutral „eine Werkstatt mit Kaffeerösterei“. |
 | 5 | **„Lebenshilfe“ in den Bildern**: der Name wird in den Web-Bildern grafisch durch „Musterwerkstatt gGmbH“ ersetzt (`tools/neutralisieren.py`). Neue Bildschirmfotos mit neutralem Namen bleiben wünschenswert. |
-| 6 | **Kontakt**: nur E-Mail, kein Formular. Adresse vorläufig `kontakt@vamireo.de` – **noch zu bestätigen/einzurichten**. |
-| 7 | **Anbieter**: Thomas Warnecke als Privatperson. Impressum und Datenschutzerklärung übernehmen die Angaben und Texte von www.warnecke.xyz (Stand 28.11.2026), ergänzt um Lizenz- und TLS-Hinweise. Speicherdauer der Server-Logs und Aufsichtsbehörde sind dort nicht genannt und deshalb auch hier nicht; ggf. rechtlich prüfen lassen. |
+| 6 | **Kontakt**: nur E-Mail, kein Formular. Adresse `kontakt@vamireo.de` (bestätigt, auch im Impressum). |
+| 7 | **Anbieter**: Thomas Warnecke als Privatperson. Impressum und Datenschutzerklärung übernehmen die Angaben und Texte von www.warnecke.xyz (Stand 28.11.2026), ergänzt um Lizenz- und TLS-Hinweise. E-Mail im Impressum: `kontakt@vamireo.de`. Server-Logs werden 30 Tage gespeichert. Aufsichtsbehörde wird (wie auf www.warnecke.xyz) nicht namentlich genannt; ggf. rechtlich prüfen lassen. |
 | 8 | **Demo**: keine öffentliche Demo, nur Bilder; Vorführung auf Anfrage per E-Mail. |
 | 9 | **Lizenz der Website**: Code GPL-3.0-or-later; Texte, Bilder, Logos © Thomas Warnecke, alle Rechte vorbehalten. |
 | 10 | **Sprache**: vorerst nur Deutsch. |

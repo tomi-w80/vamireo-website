@@ -52,7 +52,9 @@ Organisationsnamen in der Kopfzeile steht im Skript.
 
 - Impressum und Datenschutzerklärung folgen den Angaben auf www.warnecke.xyz. Bei Änderungen dort
   `site/impressum.html` und `site/datenschutz.html` mitziehen.
-- Die Kontaktadresse `kontakt@vamireo.de` muss eingerichtet sein.
+- Die Kontaktadresse `kontakt@vamireo.de` (Startseite und Impressum) muss eingerichtet sein.
+- Die Datenschutzerklärung nennt 30 Tage Speicherdauer für Server-Logs: Logrotation im Reverse
+  Proxy entsprechend einstellen (z. B. logrotate `daily` + `rotate 30`).
 
 ## Lizenz
 
