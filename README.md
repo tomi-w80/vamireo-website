@@ -70,9 +70,7 @@ cd vamireo-website
 docker compose up -d --build
 ```
 
-> Solange die Website noch nicht in `main` übernommen ist, den Branch angeben:
-> `git clone -b homepage-entwurf …`. Das Repository ist öffentlich, der Server braucht also keine
-> Zugangsdaten.
+Das Repository ist öffentlich, der Server braucht zum Klonen also keine Zugangsdaten.
 
 Prüfen, ob die Seite lokal antwortet. Die Antwort muss `ok` sein:
 
