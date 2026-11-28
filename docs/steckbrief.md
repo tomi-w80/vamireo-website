@@ -218,3 +218,18 @@ Tracking, ohne eingebundene Inhalte fremder Server (Schriften, Karten, Videos, C
 9. **Lizenz der Website**: Code der Website und Texte/Bilder (z. B. GPL für Code, Bilder
    © Thomas Warnecke)?
 10. **Sprache**: nur Deutsch, oder später auch Englisch?
+
+### Entscheidungen vom 28.11.2026 (für den ersten Entwurf)
+
+| Nr. | Entscheidung |
+| --- | --- |
+| 1 | **Hosting**: eigener Docker-Container (nginx, statisch) hinter dem vorhandenen nginx-Reverse-Proxy mit Let's Encrypt. Veröffentlichung vorerst per `git pull && docker compose up -d --build` auf dem Server; Automatisierung offen. |
+| 2 | **Zielgruppe**: Einrichtungen/Träger zuerst; IT-Verantwortliche im Abschnitt „Technik & Datenschutz“; Entwickler nur kurz (Open Source). |
+| 3 | **Quellcode**: noch kein Link. Die Website nennt die GPL und sagt, dass der Quellcode derzeit nicht öffentlich ist. |
+| 4 | **Erste Einrichtung**: wird nicht genannt; neutral „eine Werkstatt mit Kaffeerösterei“. |
+| 5 | **„Lebenshilfe“ in den Bildern**: der Name wird in den Web-Bildern grafisch durch „Musterwerkstatt gGmbH“ ersetzt (`tools/neutralisieren.py`). Neue Bildschirmfotos mit neutralem Namen bleiben wünschenswert. |
+| 6 | **Kontakt**: nur E-Mail, kein Formular. Adresse vorläufig `kontakt@vamireo.de` – **noch zu bestätigen/einzurichten**. |
+| 7 | **Anbieter**: Thomas Warnecke als Privatperson. **Offen**: ladungsfähige Anschrift, Speicherdauer der Server-Logs, E-Mail-Anbieter, zuständige Aufsichtsbehörde; rechtliche Prüfung. Platzhalter sind auf den Seiten markiert. |
+| 8 | **Demo**: keine öffentliche Demo, nur Bilder; Vorführung auf Anfrage per E-Mail. |
+| 9 | **Lizenz der Website**: Code GPL-3.0-or-later; Texte, Bilder, Logos © Thomas Warnecke, alle Rechte vorbehalten. |
+| 10 | **Sprache**: vorerst nur Deutsch. |
