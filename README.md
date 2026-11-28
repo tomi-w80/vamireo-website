@@ -44,13 +44,29 @@ Der Container startet nach einem Neustart automatisch.
 Ist Port 8082 belegt, einen anderen in eine Datei `.env` neben `compose.yaml` schreiben, z. B.
 `WEBSITE_PORT=8090`, und `docker compose up -d` ausführen.
 
-### Website aktualisieren
+### Website automatisch aktualisieren
+
+Ein Cronjob prüft alle 15 Minuten, ob es auf GitHub (Branch `main`) eine neue Version gibt, und
+baut den Container nur dann neu. Einmalig einrichten:
 
 ```bash
-cd vamireo-website
-git pull
-docker compose up -d --build
+cp deploy/cron/vamireo-website /etc/cron.d/
 ```
+
+Liegt das Repository nicht unter `/root/docker/vamireo-website`, den Pfad in
+`/etc/cron.d/vamireo-website` anpassen. Was passiert ist, steht in
+`/var/log/vamireo-website-update.log` (nur bei neuen Versionen oder Fehlern).
+
+Sofort aktualisieren, ohne auf den Cronjob zu warten:
+
+```bash
+./tools/update.sh
+```
+
+**Wichtig:** Alles, was auf `main` landet, ist nach spätestens 15 Minuten öffentlich. Änderungen
+deshalb auf einem eigenen Branch vorbereiten und erst nach `main` übernehmen, wenn sie fertig sind.
+Auf dem Server selbst keine Dateien im Repository ändern (außer `.env`), sonst bricht das Update
+mit einem Fehler im Log ab.
 
 ## Teil 2: nginx-Reverse-Proxy davor
 

@@ -1,0 +1,7 @@
+# Website alle 15 Minuten auf neue Versionen prüfen und ggf. aktualisieren.
+# Ziel auf dem Docker-Server: /etc/cron.d/vamireo-website
+# Pfad anpassen, falls das Repository woanders liegt.
+SHELL=/bin/sh
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+*/15 * * * * root /root/docker/vamireo-website/tools/update.sh >> /var/log/vamireo-website-update.log 2>&1
