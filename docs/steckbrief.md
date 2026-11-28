@@ -229,7 +229,7 @@ Tracking, ohne eingebundene Inhalte fremder Server (Schriften, Karten, Videos, C
 | 4 | **Erste Einrichtung**: wird nicht genannt; neutral „eine Werkstatt mit Kaffeerösterei“. |
 | 5 | **„Lebenshilfe“ in den Bildern**: der Name wird in den Web-Bildern grafisch durch „Musterwerkstatt gGmbH“ ersetzt (`tools/neutralisieren.py`). Neue Bildschirmfotos mit neutralem Namen bleiben wünschenswert. |
 | 6 | **Kontakt**: nur E-Mail, kein Formular. Adresse vorläufig `kontakt@vamireo.de` – **noch zu bestätigen/einzurichten**. |
-| 7 | **Anbieter**: Thomas Warnecke als Privatperson. **Offen**: ladungsfähige Anschrift, Speicherdauer der Server-Logs, E-Mail-Anbieter, zuständige Aufsichtsbehörde; rechtliche Prüfung. Platzhalter sind auf den Seiten markiert. |
+| 7 | **Anbieter**: Thomas Warnecke als Privatperson. Impressum und Datenschutzerklärung übernehmen die Angaben und Texte von www.warnecke.xyz (Stand 28.11.2026), ergänzt um Lizenz- und TLS-Hinweise. Speicherdauer der Server-Logs und Aufsichtsbehörde sind dort nicht genannt und deshalb auch hier nicht; ggf. rechtlich prüfen lassen. |
 | 8 | **Demo**: keine öffentliche Demo, nur Bilder; Vorführung auf Anfrage per E-Mail. |
 | 9 | **Lizenz der Website**: Code GPL-3.0-or-later; Texte, Bilder, Logos © Thomas Warnecke, alle Rechte vorbehalten. |
 | 10 | **Sprache**: vorerst nur Deutsch. |

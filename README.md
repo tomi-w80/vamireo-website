@@ -50,8 +50,8 @@ Organisationsnamen in der Kopfzeile steht im Skript.
 
 ## Vor der Veröffentlichung
 
-- Impressum und Datenschutzerklärung enthalten markierte Platzhalter (`site/impressum.html`,
-  `site/datenschutz.html`). Sie müssen ausgefüllt und rechtlich geprüft sein.
+- Impressum und Datenschutzerklärung folgen den Angaben auf www.warnecke.xyz. Bei Änderungen dort
+  `site/impressum.html` und `site/datenschutz.html` mitziehen.
 - Die Kontaktadresse `kontakt@vamireo.de` muss eingerichtet sein.
 
 ## Lizenz
