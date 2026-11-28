@@ -191,6 +191,35 @@ steht im Skript.
 | certbot: `Timeout during connect` / `unauthorized` | DNS-Einträge, Port 80 in der Firewall, Schritt 2 aktiv? |
 | `nginx -t` meldet `Address family not supported` | Server ohne IPv6: Zeilen `listen [::]:…` entfernen |
 | Port 8081 belegt | `WEBSITE_PORT` in `.env` setzen und in `vamireo-https.conf` anpassen |
+| Reverse Proxy läuft auf einem anderen Rechner | siehe „Reverse Proxy auf einem anderen Rechner“ unten |
+
+### Reverse Proxy auf einem anderen Rechner
+
+Standardmäßig ist der Container nur unter `127.0.0.1` erreichbar, also nur vom Server selbst.
+Läuft nginx auf einer anderen Maschine, in `.env` die **eigene LAN-Adresse** des Docker-Servers
+eintragen (nicht `0.0.0.0`, damit der Port nicht auf allen Schnittstellen offen ist):
+
+```bash
+cat > .env <<'ENV'
+WEBSITE_PORT=8082
+WEBSITE_BIND=192.168.1.20
+ENV
+docker compose up -d
+```
+
+Im Reverse Proxy dann `proxy_pass http://192.168.1.20:8082;` eintragen.
+
+Der Port ist damit für alle Rechner im Subnetz offen. Docker umgeht dabei Regeln von `ufw`.
+Soll nur der Proxy zugreifen dürfen, eine Regel in der Kette `DOCKER-USER` setzen
+(Proxy-Adresse hier `192.168.1.10`):
+
+```bash
+iptables -I DOCKER-USER -p tcp -m conntrack --ctorigdstport 8082 ! -s 192.168.1.10 -j DROP
+```
+
+Die Regel überlebt keinen Neustart: mit `iptables-persistent` o. Ä. sichern.
+
+### Reverse Proxy in einem Docker-Container
 
 Läuft der Reverse Proxy selbst in einem Docker-Container, erreicht er `127.0.0.1:8081` des Hosts
 nicht. Dann den Website-Container ins Docker-Netz des Proxys hängen und `proxy_pass` auf

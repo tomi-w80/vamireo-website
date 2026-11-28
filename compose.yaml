@@ -1,7 +1,12 @@
 # Startet die Projekthomepage als eigenen Container.
-# Der Container lauscht nur auf 127.0.0.1:8081 des Hosts; der vorhandene
+# Der Container lauscht standardmäßig nur auf 127.0.0.1:8081 des Hosts; der
 # nginx-Reverse-Proxy leitet https://www.vamireo.de dorthin weiter
-# (Beispiel: deploy/nginx-reverse-proxy.conf).
+# (Vorlagen: deploy/nginx/).
+#
+# Anpassen über eine Datei .env neben dieser Datei:
+#   WEBSITE_PORT=8082              anderer Port auf dem Host
+#   WEBSITE_BIND=192.168.1.20      eigene LAN-Adresse, wenn der Reverse Proxy
+#                                  auf einem anderen Rechner läuft
 #
 #   docker compose up -d --build
 #
@@ -12,7 +17,7 @@ services:
     container_name: vamireo-website
     restart: unless-stopped
     ports:
-      - "127.0.0.1:${WEBSITE_PORT:-8081}:8080"
+      - "${WEBSITE_BIND:-127.0.0.1}:${WEBSITE_PORT:-8081}:8080"
     read_only: true
     tmpfs:
       - /tmp
