@@ -71,9 +71,8 @@ docker compose up -d --build
 ```
 
 > Solange die Website noch nicht in `main` übernommen ist, den Branch angeben:
-> `git clone -b homepage-entwurf …`. Ist das Repository privat, braucht der Server Lesezugriff,
-> z. B. einen Deploy-Key (GitHub → Settings → Deploy keys) und die SSH-Adresse
-> `git@github.com:tomi-w80/vamireo-website.git`.
+> `git clone -b homepage-entwurf …`. Das Repository ist öffentlich, der Server braucht also keine
+> Zugangsdaten.
 
 Prüfen, ob die Seite lokal antwortet. Die Antwort muss `ok` sein:
 
