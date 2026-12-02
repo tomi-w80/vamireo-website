@@ -1,2 +1,4 @@
 # Servereigene Einstellungen (WEBSITE_PORT, WEBSITE_BIND) – nicht ins Repository
 .env
+tools/werbeclip/frames/
+tools/werbeclip/frames/
