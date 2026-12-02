@@ -117,6 +117,20 @@ Hinweise:
 - Hat der Proxy kein IPv6, in beiden Dateien die Zeilen `listen [::]:…` entfernen.
 - Das Zugriffsprotokoll des Proxys (`/var/log/nginx/vamireo/`) speichert IP-Adressen nur gekürzt.
 
+## Neue VAMIREO-Version auf der Website nachtragen
+
+Die Website ist statisch: Eine neue Version im Produkt-Repository ändert sie **nicht**
+automatisch. Bei jeder neuen Version:
+
+1. Versionshistorie (`apps/backend/app/changelog.py`) und Plan (`docs/naechste-schritte.md`) im
+   Produkt-Repository lesen.
+2. `docs/steckbrief.md` nachziehen (Stand, Module, Fahrplan).
+3. In `site/index.html` Versionsnummer (Hinweis oben, „Stand & Fahrplan“), Funktionslisten und
+   Fahrplan anpassen.
+4. Neue Bilder aus dem Handbuch sichten, nach `material/screenshots/` kopieren, ggf. in
+   `tools/neutralisieren.py` eintragen und das Skript ausführen.
+5. Nach `main` übernehmen – spätestens 15 Minuten später ist es live.
+
 ## Bilder aktualisieren
 
 Neue Bildschirmfotos zuerst sichten (nur Demodaten!), in `material/screenshots/` ablegen und dann
