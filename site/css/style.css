@@ -14,6 +14,8 @@
   --doku-akzent: #3fd6a8;
   --erp: #0a4047;
   --erp-akzent: #5ee6e0;
+  --project: #0b3550;
+  --project-akzent: #3ee0c8;
   --sys: #0c2c52;
   --sys-akzent: #66b2ff;
 
@@ -351,7 +353,7 @@ section.hell {
   margin: 2rem 0 0;
   display: grid;
   gap: 1.25rem;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
 }
 
 .kachel {
@@ -400,6 +402,7 @@ section.hell {
 
 .kachel-doku { background: var(--doku); --akzent: var(--doku-akzent); }
 .kachel-erp { background: var(--erp); --akzent: var(--erp-akzent); }
+.kachel-project { background: var(--project); --akzent: var(--project-akzent); }
 .kachel-sys { background: var(--sys); --akzent: var(--sys-akzent); }
 
 /* ---------- Module im Detail ---------- */
@@ -410,6 +413,7 @@ section.hell {
 
 .modul-doku { --modulfarbe: var(--doku); }
 .modul-erp { --modulfarbe: var(--erp); }
+.modul-project { --modulfarbe: var(--project); }
 .modul-sys { --modulfarbe: var(--sys); }
 
 .modul-kopf {
