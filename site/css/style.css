@@ -345,6 +345,28 @@ section.hell {
   font-size: 1.05rem;
 }
 
+/* ---------- Clip ---------- */
+
+.clip {
+  margin: 1.5rem 0 0;
+  max-width: 60rem;
+}
+
+.clip video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--schatten);
+  background: #0f2640;
+}
+
+.clip figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--gedaempft);
+}
+
 /* ---------- Modul-Kacheln ---------- */
 
 .kacheln {
