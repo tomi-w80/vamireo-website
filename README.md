@@ -19,6 +19,7 @@ Internet ──HTTPS──▶ nginx-Reverse-Proxy (Let's Encrypt)
 | `deploy/nginx/` | Vorlagen für den nginx-Reverse-Proxy |
 | `deploy/logrotate/` | Logrotation für den Reverse Proxy (30 Tage) |
 | `tools/neutralisieren.py` | erzeugt die Web-Bilder aus `material/screenshots/` |
+| `tools/werbeclip/` | erzeugt den Werbeclip `site/video/vamireo-werbeclip.mp4` |
 | `docs/steckbrief.md` | Inhalte, Stand und Entscheidungen |
 | `material/` | Originalmaterial (Logos, Bildschirmfotos) |
 
@@ -129,7 +130,21 @@ automatisch. Bei jeder neuen Version:
    Fahrplan anpassen.
 4. Neue Bilder aus dem Handbuch sichten, nach `material/screenshots/` kopieren, ggf. in
    `tools/neutralisieren.py` eintragen und das Skript ausführen.
-5. Nach `main` übernehmen – spätestens 15 Minuten später ist es live.
+5. Werbeclip neu erzeugen (siehe unten), wenn sich Version oder Funktionen geändert haben.
+6. Nach `main` übernehmen – spätestens 15 Minuten später ist es live.
+
+## Werbeclip
+
+Der Clip auf der Startseite (`site/video/`) entsteht aus HTML-Folien – Texte nur aus dem
+Steckbrief, Bilder aus `site/img/`. Neu erzeugen (braucht Node mit Playwright und ffmpeg):
+
+```bash
+node tools/werbeclip/folien.js
+python3 tools/werbeclip/video.py
+```
+
+Texte, Reihenfolge und Versionsnummer stehen in `tools/werbeclip/folien.js`, die Dauer je Folie
+in `tools/werbeclip/video.py`.
 
 ## Bilder aktualisieren
 
