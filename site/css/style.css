@@ -347,9 +347,22 @@ section.hell {
 
 /* ---------- Clip ---------- */
 
+.clip-raster {
+  display: grid;
+  gap: 1.5rem 3rem;
+  align-items: center;
+}
+
+@media (min-width: 60rem) {
+  .clip-raster {
+    grid-template-columns: 1fr 30rem;
+  }
+}
+
 .clip {
-  margin: 1.5rem 0 0;
-  max-width: 60rem;
+  margin: 0;
+  width: 100%;
+  max-width: 30rem;
 }
 
 .clip video {
