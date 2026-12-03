@@ -15,11 +15,13 @@ DST = ROOT / "site" / "img" / "screens"
 NEU = "Musterwerkstatt gGmbH"
 FONT_DIR = Path("/usr/share/fonts/opentype/inter")
 
-# Bilder, deren Kopfzeile den Organisationsnamen zeigt (gesichtet am 28.11.2026, project-Bilder am 02.12.2026)
+# Bilder, deren Kopfzeile den Organisationsnamen zeigt (gesichtet am 28.11.2026, project-Bilder am 02.12.2026,
+# Lieferschein/Arbeitsgruppen/Anteile am 03.12.2026)
 KOPFZEILE = [
     "bestaende", "charge-herkunft", "doku-uebersicht", "einkauf-vorschlaege",
     "erp-uebersicht", "fertigungsauftrag", "klientenakte", "roestmeldung",
     "roestprotokoll", "projekte", "projekt-aufgaben", "meine-aufgaben",
+    "lieferschein-entnahmen", "auftrag-lieferstand", "preis-anteile", "arbeitsgruppen",
 ]
 BREITEN = (1600, 800)
 
