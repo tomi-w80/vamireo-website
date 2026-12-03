@@ -44,7 +44,7 @@
       <div class="inhalt">
         <div class="start-raster">
           <div>
-            <p class="reifegrad">In Entwicklung · Version 0.34.1 · Pilotbetrieb mit Testdaten</p>
+            <p class="reifegrad">In Entwicklung · Version 0.36.0 · Pilotbetrieb mit Testdaten</p>
             <h1 id="titel">Begleitung, Verwaltung und Werkstatt in einer Anwendung</h1>
             <p class="claim-text">
               VAMIREO ist eine ganzheitliche Software für die <strong>Eingliederungshilfe</strong>, für
@@ -99,7 +99,7 @@
           <figcaption id="clip-beschreibung">
             Inhalt: die Module doku, erp, project und sys mit Bildschirmfotos (Demodaten), die Werte
             hinter dem Namen, Betrieb auf dem eigenen Server und der aktuelle Entwicklungsstand
-            (Version 0.34.1, Pilotbetrieb mit Testdaten).
+            (Version 0.36.0, Pilotbetrieb mit Testdaten).
           </figcaption>
         </figure>
         </div>
@@ -122,7 +122,7 @@
           </li>
           <li class="kachel kachel-erp">
             <h3>VAMIREO<span>.erp</span></h3>
-            <p>Warenwirtschaft und Produktion: Lager, Einkauf, Aufträge, Chargen und Fertigung.</p>
+            <p>Warenwirtschaft und Produktion: Lager, Einkauf, Aufträge, Lieferscheine, Chargen und Fertigung.</p>
             <a href="#erp">Mehr zu erp</a>
           </li>
           <li class="kachel kachel-project">
@@ -205,18 +205,21 @@
         <h2 id="erp-titel">VAMIREO.erp – Warenwirtschaft und Produktion</h2>
         <p class="einleitung">
           Entstanden für eine Werkstatt mit Kaffeerösterei, aber allgemein nutzbar: vom Einkauf über
-          Lager und Fertigung bis zum Kundenauftrag, mit lückenlos nachvollziehbaren Chargen.
+          Lager und Fertigung bis zum Lieferschein, mit lückenlos nachvollziehbaren Chargen.
         </p>
         <div class="modul-raster">
           <ul class="liste">
             <li><strong>Artikel</strong> mit Preistabelle, Kunden und Lieferanten, <strong>Lager</strong> mit Lagerplätzen</li>
+            <li><strong>Material- und Lohnanteil</strong> an Verkaufspreisen in % und Euro – ein Wert genügt, VAMIREO rechnet die übrigen; Grundlage für den späteren Ausweis des Lohnanteils auf der Rechnung (§&nbsp;223&nbsp;SGB&nbsp;IX) <span class="neu">neu in 0.36</span></li>
+            <li><strong>Arbeitsgruppen</strong> mit Kostenstelle: Artikel gehören zu einer Arbeitsgruppe, der Fertigungsauftrag übernimmt sie als Vorschlag <span class="neu">neu in 0.36</span></li>
             <li><strong>Buchen</strong>: Ein-, Aus- und Umlagern mit unveränderlichem Bewegungsjournal und Storno; <strong>Bestände</strong> je Lager, Mindestbestand, Bestandsliste als PDF</li>
             <li><strong>Etiketten</strong> mit QR-Code; <strong>Kamera-Scan</strong> von QR-Codes auf Smartphone und Tablet</li>
             <li><strong>Stücklisten</strong> mit Versionen, Freigabe und mehrstufiger Bedarfsrechnung</li>
             <li><strong>Einkauf</strong>: Lieferantenkonditionen mit Preisstaffeln, automatische Bestellvorschläge, Bestellung als PDF und per E-Mail, Wareneingang mit Teillieferungen und Lieferscheinablage</li>
           </ul>
           <ul class="liste">
-            <li><strong>Auftragsbearbeitung</strong>: Angebote mit Preisfindung, Rabatten, Steuerausweis und Textbausteinen, als Geschäftsbrief nach DIN 5008 (PDF); Kundenaufträge mit nachvollziehbaren Fassungen der Auftragsbestätigung, Versand per E-Mail</li>
+            <li><strong>Auftragsbearbeitung</strong>: Angebote mit Preisfindung, Rabatten, Steuerausweis und Textbausteinen, als Geschäftsbrief nach DIN 5008 (PDF); Kundenaufträge mit nachvollziehbaren Fassungen der Auftragsbestätigung, Versand per E-Mail; Lieferstand je Position (bestellt, geliefert, gestrichen, offen)</li>
+            <li><strong>Lieferscheine und Warenausgang</strong> <span class="neu">neu in 0.35</span>: aus dem Kundenauftrag mit Teillieferungen oder ohne Auftrag; Entnahme je Lagerplatz und Charge mit Vorschlag nach FIFO oder FEFO; Packzettel, Lieferschein als PDF mit Chargennummern und per E-Mail; Storno bucht auf dieselben Chargen zurück</li>
             <li><strong>Chargenverwaltung</strong>: Chargen ab dem Wareneingang, Quarantäne und Freigabe, Sperren und Rückruf, Herkunft und Verwendung jeder Charge</li>
             <li><strong>Fertigungsaufträge</strong>: Materialreservierung je Charge, Rückmeldung, neue Charge mit Verknüpfung zu den verbrauchten Chargen; Fertigungsvorschläge aus Mindestbestand und Kundenaufträgen, mehrstufig über die Stückliste; Fertigungsauftrag als PDF</li>
             <li><strong>Rösten mit Einbrand</strong>: Röstmeldung je Röstvorgang mit Röster, Röstzeit, Rohkaffee-Einsatz und gewogenem Röstkaffee; Einbrand in kg und % mit Warnung bei Abweichung vom Richtwert; Röstprotokoll mit Summen als PDF und CSV</li>
@@ -440,7 +443,7 @@
       <div class="inhalt">
         <h2 id="stand-titel">Stand &amp; Fahrplan</h2>
         <p class="einleitung">
-          VAMIREO ist in aktiver Entwicklung. Die aktuelle Version ist <strong>0.34.1</strong>.
+          VAMIREO ist in aktiver Entwicklung. Die aktuelle Version ist <strong>0.36.0</strong>.
           Versionen mit 0.x sind Entwicklungsversionen.
         </p>
 
@@ -463,11 +466,12 @@
 
         <h3>Geplant</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.34.1</span> aktuell: VAMIREO.project mit Projekten, Aufgaben und E-Mail-Erinnerungen</li>
-          <li><span class="version">0.35.0</span> Mischen und Abfüllen (Mischverhältnis, Abfüllung, Chargenetiketten, MHD)</li>
-          <li><span class="version">0.36.0</span> Lieferschein und Warenausgang mit Chargen, Retouren</li>
-          <li><span class="version">0.37.0</span> Rechnung mit E-Rechnung</li>
-          <li><span class="version">0.38.0</span> Rückverfolgung über alle Stufen, Rückrufbericht, Auswertungen</li>
+          <li class="aktuell"><span class="version">0.36.0</span> aktuell: Arbeitsgruppen und Material-/Lohnanteil an Verkaufspreisen; seit 0.35.0 Lieferscheine mit Chargen</li>
+          <li><span class="version">0.36.1</span> Retouren gegen einen gebuchten Lieferschein</li>
+          <li><span class="version">0.37.0</span> Rechnung mit E-Rechnung, Ausweis des Lohnanteils, Gutschrift für Retouren</li>
+          <li><span class="version">0.38.0</span> Mischen und Abfüllen (Mischverhältnis, Abfüllung, Chargenetiketten, MHD)</li>
+          <li><span class="version">0.39.0</span> Lohnfertigung mit Beistellteilen</li>
+          <li><span class="version">0.40.0</span> Rückverfolgung über alle Stufen, Rückrufbericht, Auswertungen</li>
           <li><span class="version">1.0.0</span> Freigabe für echte Klientendaten</li>
         </ol>
         <p class="klein">Reihenfolge und Inhalte der geplanten Versionen können sich ändern.</p>

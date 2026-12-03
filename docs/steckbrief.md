@@ -1,6 +1,6 @@
 # Steckbrief für die Projekthomepage www.vamireo.de
 
-Stand: 02.12.2026 · Grundlage: VAMIREO Version 0.34.1 (README, Handbuch und Versionshistorie
+Stand: 03.12.2026 · Grundlage: VAMIREO Version 0.36.0 (README, Handbuch und Versionshistorie
 des Produkt-Repositorys VAMIREO, das **privat** ist)
 
 Dieser Steckbrief ist der Ausgangspunkt für die Website. Er beschreibt nur Funktionen, die es in
@@ -78,7 +78,14 @@ Entstanden für eine Werkstatt mit Kaffeerösterei – die Funktionen sind allge
 - **Fertigungsaufträge**: Materialreservierung je Charge, Rückmeldung, neue Charge mit
   Verknüpfung zu den verbrauchten Chargen, **Fertigungsvorschläge** aus Mindestbestand und
   Kundenaufträgen, mehrstufig über die Stückliste, Fertigungsauftrag als PDF
-- **Rösten mit Einbrand** (neu in 0.33.0): Röstmeldung je Röstvorgang mit Röster, Röstzeit,
+- **Lieferscheine und Warenausgang** (0.35.0): aus dem Kundenauftrag (Teillieferungen, Reste mit
+  Grund streichen) oder ohne Auftrag; keine Preise; Entnahme je Lagerplatz und Charge mit Vorschlag
+  nach FIFO/FEFO; Packzettel, PDF mit Chargennummern, E-Mail mit Versandprotokoll; nach dem Buchen
+  unveränderlich, Storno bucht zurück; Lieferstand je Auftragsposition
+- **Arbeitsgruppen** mit Kostenstelle (0.36.0): je Artikel, Vorschlag im Fertigungsauftrag
+- **Material- und Lohnanteil** an Verkaufspreisen in % und Euro (0.36.0); Grundlage für den
+  späteren Ausweis des Lohnanteils auf der Rechnung (§ 223 SGB IX)
+- **Rösten mit Einbrand** (0.33.0): Röstmeldung je Röstvorgang mit Röster, Röstzeit,
   Rohkaffee-Einsatz und gewogenem Röstkaffee; Einbrand in kg und % mit Warnung gegen den Richtwert;
   **Röstprotokoll** mit Summen als PDF und CSV
 
@@ -125,7 +132,7 @@ Interne Projekte und Aufgaben **ohne Klientenbezug** (z. B. Sommerfest, Tag der 
 
 ## 4. Stand und Reifegrad – bitte ehrlich darstellen
 
-- Aktuelle Version: **0.34.1** (Versionen 0.x = in Entwicklung)
+- Aktuelle Version: **0.36.0** (Versionen 0.x = in Entwicklung)
 - **Pilotbetrieb** auf eigenem Server ist möglich – **mit synthetischen Testdaten**.
 - **Vor dem Einsatz mit echten Klientendaten (Version 1.0.0) noch offen:** getestetes
   Backup/Restore, Zwei-Faktor-Anmeldung für Administratoren, Datenschutz-Folgenabschätzung,
@@ -139,12 +146,13 @@ bewerben.
 
 | Version | Inhalt |
 | --- | --- |
-| 0.35.0 | Mischen und Abfüllen (Mischverhältnis, Abfüllung, Chargenetiketten, MHD) |
-| 0.36.0 | Lieferschein und Warenausgang mit Chargen, Retouren |
-| 0.37.0 | Rechnung mit E-Rechnung |
-| 0.38.0 | Rückverfolgung über alle Stufen, Rückrufbericht, Auswertungen |
+| 0.36.1 | Retouren gegen einen gebuchten Lieferschein |
+| 0.37.0 | Rechnung mit E-Rechnung, Ausweis des Lohnanteils, Gutschrift für Retouren |
+| 0.38.0 | Mischen und Abfüllen (Mischverhältnis, Abfüllung, Chargenetiketten, MHD) |
+| 0.39.0 | Lohnfertigung mit Beistellteilen |
+| 0.40.0 | Rückverfolgung über alle Stufen, Rückrufbericht, Auswertungen |
 
-VAMIREO.project wurde vorgezogen (0.34.x); die ERP-Versionen haben sich dadurch um eins verschoben.
+Lieferschein und Rechnung wurden vor Mischen und Abfüllen gezogen (03.12.2026).
 | 1.0.0 | Freigabe für echte Klientendaten (siehe oben) |
 
 Reihenfolge und Inhalte können sich ändern; Termine nicht nennen.
