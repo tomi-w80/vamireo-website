@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 const D = __dirname;
 const SITE = path.resolve(D, '../../site') + '/';
-const VERSION = '0.36.0';
+const VERSION = '0.37.1';
 const css = `
 *{box-sizing:border-box;margin:0}
 body{width:1920px;height:1080px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#1a1f26;
@@ -49,7 +49,7 @@ const szenen = [
  ['', bild(doku,'VAMIREO.doku','Betreuung und <span>Dokumentation</span>','Termine, offene Entwürfe und Geburtstage auf der Startseite.','doku-uebersicht')],
  ['', bild(doku,'VAMIREO.doku','Meine Klienten','Fälligkeiten, Entwürfe und Favoriten im Blick – bis zur vollständigen Klientenakte.','meine-klienten')],
  ['', bild(doku,'VAMIREO.doku','Einfach <span>diktieren</span>','Die Spracherkennung läuft auf dem eigenen Server. Schnelldokumentation auch ohne Verbindung.','dokumentation-neu')],
- ['', bild(erp,'VAMIREO.erp','Warenwirtschaft und <span>Produktion</span>','Lager, Einkauf, Angebote, Kundenaufträge und Lieferscheine mit Chargen.','erp-uebersicht')],
+ ['', bild(erp,'VAMIREO.erp','Warenwirtschaft und <span>Produktion</span>','Lager, Einkauf, Aufträge, Lieferscheine und E-Rechnung – mit Chargen.','erp-uebersicht')],
  ['', bild(erp,'VAMIREO.erp','Chargen <span>lückenlos</span> nachvollziehen','Herkunft und Verwendung jeder Charge, Quarantäne, Sperren und Rückruf.','charge-herkunft')],
  ['', bild(erp,'VAMIREO.erp','Rösten mit <span>Einbrand</span>','Röstmeldung je Röstvorgang mit Einbrand in kg und %, Röstprotokoll als PDF und CSV.','roestprotokoll')],
  ['', bild(project,'VAMIREO.project','Projekte und <span>Aufgaben</span>','Wer macht was bis wann? Mit E&#8209;Mail bei Zuweisung und Erinnerung vor der Frist. Ohne Klientenbezug.','projekt-aufgaben')],

@@ -22,6 +22,7 @@ KOPFZEILE = [
     "erp-uebersicht", "fertigungsauftrag", "klientenakte", "roestmeldung",
     "roestprotokoll", "projekte", "projekt-aufgaben", "meine-aufgaben",
     "lieferschein-entnahmen", "auftrag-lieferstand", "preis-anteile", "arbeitsgruppen",
+    "retoure-pruefen", "rechnungen", "rechnung-entwurf", "rechnung-e-rechnung", "formulare",
 ]
 BREITEN = (1600, 800)
 
