@@ -2,3 +2,4 @@
 .env
 tools/werbeclip/frames/
 tools/werbeclip/frames/
+__pycache__/
