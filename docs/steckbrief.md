@@ -1,6 +1,6 @@
 # Steckbrief für die Projekthomepage www.vamireo.de
 
-Stand: 04.12.2026 · Grundlage: VAMIREO Version 0.37.1 (README, Handbuch und Versionshistorie
+Stand: 07.12.2026 · Grundlage: VAMIREO Version 0.37.4 (README, Handbuch und Versionshistorie
 des Produkt-Repositorys VAMIREO, das **privat** ist)
 
 Dieser Steckbrief ist der Ausgangspunkt für die Website. Er beschreibt nur Funktionen, die es in
@@ -63,7 +63,14 @@ die Bereiche, für die sie Rechte hat (wer nur im Lager arbeitet, sieht doku nic
 
 Entstanden für eine Werkstatt mit Kaffeerösterei – die Funktionen sind allgemein nutzbar.
 
-- **Artikel** mit Preistabelle, Kunden und Lieferanten, **Lager** mit Lagerplätzen
+- **Artikel** mit Preistabelle, Kunden und Lieferanten, **Lager** mit Lagerplätzen; die Karten
+  sind in **Reiter** gegliedert (0.37.2–0.37.4): Kunden/Lieferanten (Warenwirtschaft,
+  Rechnungsanschrift, Lieferanschriften, Ansprechpartner), Artikel (Stammdaten, Einheit und
+  Verpackung, Einkauf, Preise, Bestand, Bewegungen), Lager (Lagerübersicht, Freilager, Standort,
+  Lager anlegen, Lagerplätze)
+- **Biolager** (0.37.3): Bio-Artikel nur ins Biolager, ins Biolager nur Bio-Artikel – geprüft
+  beim Einlagern, Wareneingang, Korrekturzugang und Umlagerung; Sperr-, Ausschuss- und
+  Produktionslager ausgenommen
 - **Buchen**: Ein-, Aus- und Umlagern mit unveränderlichem Bewegungsjournal und Storno;
   **Bestände** je Lager, Mindestbestand, Bestandsliste als PDF
 - **Etiketten** mit QR-Code; **Kamera-Scan** von QR-Codes auf Smartphone und Tablet
@@ -96,7 +103,8 @@ Entstanden für eine Werkstatt mit Kaffeerösterei – die Funktionen sind allge
   XRechnung für Kunden mit Leitweg-ID; abweichende Rechnungsanschrift; Prüfung der Pflichtangaben;
   Positionen mit 0 % Umsatzsteuer noch nicht als E-Rechnung möglich
 - **Eigene Formulare** (0.37.1): Briefpapier als PDF für alle Verkaufsbelege (Seite 1 und
-  Folgeseiten), Fassungen „gültig ab“, Ränder, Probedruck; Zuordnung zu Mitarbeitenden und Gruppen
+  Folgeseiten), Fassungen „gültig ab“, Ränder, Probedruck; Zuordnung zu Mitarbeitenden und Gruppen; löschbar, solange sie auf keinem
+  Beleg stehen (0.37.4)
 - **Rösten mit Einbrand** (0.33.0): Röstmeldung je Röstvorgang mit Röster, Röstzeit,
   Rohkaffee-Einsatz und gewogenem Röstkaffee; Einbrand in kg und % mit Warnung gegen den Richtwert;
   **Röstprotokoll** mit Summen als PDF und CSV
@@ -144,7 +152,7 @@ Interne Projekte und Aufgaben **ohne Klientenbezug** (z. B. Sommerfest, Tag der 
 
 ## 4. Stand und Reifegrad – bitte ehrlich darstellen
 
-- Aktuelle Version: **0.37.1** (Versionen 0.x = in Entwicklung)
+- Aktuelle Version: **0.37.4** (Versionen 0.x = in Entwicklung)
 - **Pilotbetrieb** auf eigenem Server ist möglich – **mit synthetischen Testdaten**.
 - **Vor dem Einsatz mit echten Klientendaten (Version 1.0.0) noch offen:** getestetes
   Backup/Restore, Zwei-Faktor-Anmeldung für Administratoren, Datenschutz-Folgenabschätzung,

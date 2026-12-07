@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 const D = __dirname;
 const SITE = path.resolve(D, '../../site') + '/';
-const VERSION = '0.37.1';
+const VERSION = '0.37.4';
 const css = `
 *{box-sizing:border-box;margin:0}
 body{width:1920px;height:1080px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#1a1f26;
