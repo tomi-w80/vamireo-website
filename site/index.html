@@ -44,7 +44,7 @@
       <div class="inhalt">
         <div class="start-raster">
           <div>
-            <p class="reifegrad">In Entwicklung · Version 0.37.4 · Pilotbetrieb mit Testdaten</p>
+            <p class="reifegrad">In Entwicklung · Version 0.37.5 · Pilotbetrieb mit Testdaten</p>
             <h1 id="titel">Begleitung, Verwaltung und Werkstatt in einer Anwendung</h1>
             <p class="claim-text">
               VAMIREO ist eine ganzheitliche Software für die <strong>Eingliederungshilfe</strong>, für
@@ -99,7 +99,7 @@
           <figcaption id="clip-beschreibung">
             Inhalt: die Module doku, erp, project und sys mit Bildschirmfotos (Demodaten), die Werte
             hinter dem Namen, Betrieb auf dem eigenen Server und der aktuelle Entwicklungsstand
-            (Version 0.37.4, Pilotbetrieb mit Testdaten).
+            (Version 0.37.5, Pilotbetrieb mit Testdaten).
           </figcaption>
         </figure>
         </div>
@@ -140,7 +140,7 @@
         <ul class="kacheln">
           <li class="kachel kachel-recruiting">
             <h3>VAMIREO<span>.recruiting</span></h3>
-            <p>Bewerbermanagement: Stellen, Karriereportal, Bewerberakte und Vorstellungsgespräche. Eine
+            <p>Bewerbermanagement: Stellen, Karriereportal, Bewerberakte, Vorstellungsgespräche, Bewerberpool und Löschkonzept. Eine
               eigene Anwendung im gleichen Stil, technisch von den vier Modulen getrennt.</p>
             <a href="#recruiting">Mehr zu recruiting</a>
           </li>
@@ -225,7 +225,7 @@
             <li><strong>Buchen</strong>: Ein-, Aus- und Umlagern mit unveränderlichem Bewegungsjournal und Storno; <strong>Bestände</strong> je Lager, Mindestbestand, Bestandsliste als PDF</li>
             <li><strong>Etiketten</strong> mit QR-Code; <strong>Kamera-Scan</strong> von QR-Codes auf Smartphone und Tablet</li>
             <li><strong>Stücklisten</strong> mit Versionen, Freigabe und mehrstufiger Bedarfsrechnung</li>
-            <li><strong>Einkauf</strong>: Lieferantenkonditionen mit Preisstaffeln, automatische Bestellvorschläge, Bestellung als PDF und per E-Mail, Wareneingang mit Teillieferungen und Lieferscheinablage</li>
+            <li><strong>Einkauf</strong>: Lieferantenkonditionen mit Preisstaffeln, automatische Bestellvorschläge, Bestellung als PDF und per E-Mail, Wareneingang mit Teillieferungen und Lieferscheinablage; die Bestellung erscheint als <strong>Geschäftsbrief</strong> wie Angebot und Rechnung, mit Briefkopf aus den Firmendaten oder eigenem Formular <span class="neu">neu in 0.37.5</span></li>
           </ul>
           <ul class="liste">
             <li><strong>Auftragsbearbeitung</strong>: Angebote mit Preisfindung, Rabatten, Steuerausweis und Textbausteinen, als Geschäftsbrief nach DIN 5008 (PDF); Kundenaufträge mit nachvollziehbaren Fassungen der Auftragsbestätigung, Versand per E-Mail; Lieferstand je Position (bestellt, geliefert, gestrichen, offen)</li>
@@ -233,7 +233,7 @@
             <li><strong>Retouren</strong> <span class="neu">neu in 0.36.1</span>: Rücknahme gegen einen gebuchten Lieferschein je Entnahme (Lagerplatz, Charge) mit Grund, wahlweise mit Ersatzlieferung; die Ware liegt im Sperrlager, bis sie geprüft und freigegeben oder verschrottet ist, auch in Teilmengen</li>
             <li><strong>Rechnungen</strong> <span class="neu">neu in 0.37</span>: aus einem oder mehreren Lieferscheinen (Sammelrechnung) oder ohne Lieferschein; lückenlose Nummern, unveränderlich archiviertes PDF mit Prüfsumme, Versand per E-Mail; Summe des Lohnanteils mit Hinweistext; Gutschriften, auch aus einer Retoure, und Stornorechnungen</li>
             <li><strong>E-Rechnung</strong> <span class="neu">neu in 0.37.1</span>: ZUGFeRD (EN&nbsp;16931) im PDF/A-3 und als XML, XRechnung für Kunden mit Leitweg-ID, abweichende Rechnungsanschrift, Prüfung der Pflichtangaben vor der Ausgabe; Positionen mit 0&nbsp;% Umsatzsteuer gehen noch nicht als E-Rechnung</li>
-            <li><strong>Eigene Formulare</strong> <span class="neu">neu in 0.37.1</span>: Briefpapier als PDF für alle Verkaufsbelege mit Fassungen „gültig ab“, Rändern und Probedruck, zuordenbar zu Mitarbeitenden und Gruppen; seit 0.37.4 löschbar, solange sie auf keinem Beleg stehen</li>
+            <li><strong>Eigene Formulare</strong> <span class="neu">neu in 0.37.1</span>: Briefpapier als PDF für alle Verkaufsbelege und seit 0.37.5 für Bestellungen, mit Fassungen „gültig ab“, Rändern und Probedruck, zuordenbar zu Mitarbeitenden und Gruppen; seit 0.37.4 löschbar, solange sie auf keinem Beleg stehen</li>
             <li><strong>Chargenverwaltung</strong>: Chargen ab dem Wareneingang, Quarantäne und Freigabe, Sperren und Rückruf, Herkunft und Verwendung jeder Charge</li>
             <li><strong>Fertigungsaufträge</strong>: Materialreservierung je Charge, Rückmeldung, neue Charge mit Verknüpfung zu den verbrauchten Chargen; Fertigungsvorschläge aus Mindestbestand und Kundenaufträgen, mehrstufig über die Stückliste; Fertigungsauftrag als PDF</li>
             <li><strong>Rösten mit Einbrand</strong>: Röstmeldung je Röstvorgang mit Röster, Röstzeit, Rohkaffee-Einsatz und gewogenem Röstkaffee; Einbrand in kg und % mit Warnung bei Abweichung vom Richtwert; Röstprotokoll mit Summen als PDF und CSV</li>
@@ -471,7 +471,7 @@
           Datenbank, Anmeldung und Rechteverwaltung. Mit doku, erp, project und sys ist sie technisch nicht verbunden.
         </p>
         <div class="hinweisbox" role="note">
-          <h3>Version 0.4.0, noch nicht produktionsbereit</h3>
+          <h3>Version 0.5.1, noch nicht produktionsbereit</h3>
           <p>
             VAMIREO.recruiting ist in Entwicklung und <strong>noch nicht für echte Bewerberdaten freigegeben</strong>.
             Eingesetzt werden darf es erst nach erfolgreicher Abnahme und Freigabe.
@@ -479,46 +479,57 @@
         </div>
         <ul class="liste">
           <li><strong>Stellen</strong> anlegen, mit formatiertem Text beschreiben und veröffentlichen</li>
-          <li><strong>Karriereportal</strong> für Bewerbende: Stellenangebote mit Suche, Online-Bewerbung mit Unterlagen, Virenprüfung der Dateien, Eingangsbestätigung per E-Mail, Impressum und Datenschutzhinweise</li>
+          <li><strong>Karriereportal</strong> für Bewerbende: Stellenangebote mit Suche, Online-Bewerbung mit Unterlagen, Virenprüfung der Dateien, Eingangsbestätigung per E-Mail, Impressum und Datenschutzhinweise; Überschrift, Einleitung, Farbe und Logo des Portals lassen sich an die eigene Website anpassen</li>
           <li><strong>Bewerbung erfassen</strong> für Bewerbungen per Post, E-Mail oder persönlich</li>
           <li><strong>Bewerberakte</strong> mit Unterlagen, internen Notizen, freiwilligen Bewertungen (ohne Gesamtpunktzahl und ohne automatische Auswertung) und Statusverlauf</li>
           <li><strong>Ablauf</strong>: Prüfung, Weiterleitung an Fachbereiche, Einladungs- oder Absagevorschlag, Freigabe durch die Personalabteilung; der Status wechselt erst, wenn die E-Mail an den Mailserver übergeben ist</li>
           <li><strong>Vorstellungsgespräche</strong> mit Ort, Dauer, optionalem Videolink und internen Teilnehmenden; Einladung, Verschiebung und Absage mit <strong>Kalenderdatei</strong>; Gespräch dokumentieren, Zusage versenden, Einstellung erfassen</li>
           <li><strong>Kommunikationsverlauf</strong> aller E-Mails an Bewerbende, E-Mail-Vorlagen mit Vorschau, Einzelnachrichten wie Zwischenbescheide</li>
           <li><strong>Übersicht</strong> mit Kennzahlen, <strong>Liste</strong> und <strong>Tafel</strong> nach Status, <strong>Kalender</strong> mit Gesprächen und Wiedervorlagen; Fristen mit Eskalation</li>
-          <li><strong>Anmeldung</strong> mit lokalem Konto oder Active Directory, Zwei-Faktor-Anmeldung; Rollen und Rechte je Organisationseinheit, serverseitig geprüft; Audit-Protokoll</li>
+          <li><strong>Anmeldung</strong> mit lokalem Konto oder Active Directory, Zwei-Faktor-Anmeldung; Rollen und Rechte je Organisationseinheit, serverseitig geprüft</li>
+          <li><strong>Bewerberpool</strong> <span class="neu">neu in 0.5</span>: Einwilligung per persönlichem Link (Einwilligen, Ablehnen, Widerruf), Schlagworte, Zuordnung zu Stellen, Suche; Ende bei Widerruf oder nach 12 Monaten</li>
+          <li><strong>Löschkonzept</strong> <span class="neu">neu in 0.5</span>: Löschdatum je Abschlussart, tägliche automatische Löschung von Akte, Unterlagen und Nachrichten, Löschsperren, Löschübersicht und Löschnachweis ohne Personendaten</li>
+          <li><strong>Rechte der Betroffenen</strong> <span class="neu">neu in 0.5</span>: Datenauskunft als ZIP, Einschränkung der Verarbeitung, vorzeitige Löschung</li>
+          <li><strong>Beteiligung und Freigaben</strong> <span class="neu">neu in 0.5</span>: Regeln je Rolle und Organisationseinheit, Beteiligungsanfragen, erforderliche Freigaben vor der Zusage</li>
+          <li><strong>Auswertungen</strong> <span class="neu">neu in 0.5</span>: Kennzahlen, Bearbeitungsdauern, Eingang je Monat und Verteilungen mit Filtern, jede Grafik auch als Tabelle, Export als CSV und Excel; Werte unter 5 werden zum Schutz einzelner Personen nicht ausgewiesen</li>
+          <li><strong>Audit-Protokoll</strong> mit Filter und CSV-Export</li>
           <li>Keine automatische Bewertung, Auswahl oder Ablehnung und keine externen KI-Dienste: Entscheidungen treffen Menschen</li>
         </ul>
         <ul class="galerie" aria-label="Bildschirmfotos aus VAMIREO.recruiting">
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/recruiting-uebersicht.webp"><img src="/img/screens/800/recruiting-uebersicht.webp" width="1600" height="1000" loading="lazy" alt="Übersicht mit Kennzahlen zu Bewerbungen, Stellen und Gesprächen"></a>
+              <a href="/img/screens/1600/recruiting-uebersicht.webp?v=2"><img src="/img/screens/800/recruiting-uebersicht.webp?v=2" width="1600" height="1000" loading="lazy" alt="Übersicht mit Kennzahlen zu Bewerbungen, Stellen und Gesprächen"></a>
               <figcaption>Übersicht</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/recruiting-tafel.webp"><img src="/img/screens/800/recruiting-tafel.webp" width="1600" height="1000" loading="lazy" alt="Tafel mit Bewerbungen in Spalten nach Status"></a>
+              <a href="/img/screens/1600/recruiting-tafel.webp?v=2"><img src="/img/screens/800/recruiting-tafel.webp?v=2" width="1600" height="1000" loading="lazy" alt="Tafel mit Bewerbungen in Spalten nach Status"></a>
               <figcaption>Tafel nach Status</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/recruiting-akte.webp"><img src="/img/screens/800/recruiting-akte.webp" width="1600" height="1000" loading="lazy" alt="Bewerberakte mit geplantem Vorstellungsgespräch"></a>
+              <a href="/img/screens/1600/recruiting-akte.webp?v=2"><img src="/img/screens/800/recruiting-akte.webp?v=2" width="1600" height="1000" loading="lazy" alt="Bewerberakte mit geplantem Vorstellungsgespräch"></a>
               <figcaption>Bewerberakte mit Gespräch</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/recruiting-portal.webp"><img src="/img/screens/800/recruiting-portal.webp" width="1600" height="1000" loading="lazy" alt="Karriereportal mit Stellenangeboten, Suche und Arbeitsort"></a>
-              <figcaption>Karriereportal</figcaption>
+              <a href="/img/screens/1600/recruiting-auswertungen.webp"><img src="/img/screens/800/recruiting-auswertungen.webp" width="1600" height="1000" loading="lazy" alt="Auswertungen mit Kennzahlen, Eingang je Monat und Verteilungen; kleine Werte als „< 5“"></a>
+              <figcaption>Auswertungen</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/recruiting-datenschutz.webp"><img src="/img/screens/800/recruiting-datenschutz.webp" width="1600" height="1000" loading="lazy" alt="Bereich „Datenschutz und Löschung“ in der Bewerberakte mit Löschsperre, Einschränkung, Datenauskunft und vorzeitiger Löschung"></a>
+              <figcaption>Datenschutz und Löschung</figcaption>
             </figure>
           </li>
         </ul>
         <h3>Geplant</h3>
         <ul class="liste">
-          <li>Bewerberpool mit Einwilligung, Statistiken, Beteiligung von Interessenvertretungen, Löschkonzept und Rechte der Betroffenen (Phase 5)</li>
-          <li>danach Qualitätssicherung und Abnahme (Phase 6)</li>
+          <li>Qualitätssicherung und Abnahme (Phase 6), unter anderem Sicherheitsprüfung, Lasttest, Backup und Wiederherstellung; erst danach Freigabe für echte Bewerberdaten</li>
         </ul>
       </div>
     </section>
@@ -595,7 +606,7 @@
       <div class="inhalt">
         <h2 id="stand-titel">Stand &amp; Fahrplan</h2>
         <p class="einleitung">
-          VAMIREO ist in aktiver Entwicklung. Die aktuelle Version ist <strong>0.37.4</strong>.
+          VAMIREO ist in aktiver Entwicklung. Die aktuelle Version ist <strong>0.37.5</strong>.
           Versionen mit 0.x sind Entwicklungsversionen.
         </p>
 
@@ -618,7 +629,7 @@
 
         <h3>Geplant</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.37.4</span> aktuell: Kunden, Artikel und Lager in Reitern, Biolager und Bio-Artikel; seit 0.37.1 E-Rechnung (ZUGFeRD, XRechnung) und eigene Formulare, seit 0.37.0 Rechnungen mit Lohnanteil</li>
+          <li class="aktuell"><span class="version">0.37.5</span> aktuell: Bestellung an Lieferanten als Geschäftsbrief; seit 0.37.2–0.37.4 Kunden, Artikel und Lager in Reitern, Biolager und Bio-Artikel; seit 0.37.1 E-Rechnung (ZUGFeRD, XRechnung) und eigene Formulare, seit 0.37.0 Rechnungen mit Lohnanteil</li>
           <li><span class="version">0.38.0</span> Mischen und Abfüllen (Mischverhältnis, Abfüllung, Chargenetiketten, MHD)</li>
           <li><span class="version">0.39.0</span> Lohnfertigung mit Beistellteilen</li>
           <li><span class="version">0.40.0</span> Rückverfolgung über alle Stufen, Rückrufbericht, Auswertungen</li>
@@ -628,8 +639,7 @@
 
         <h3>VAMIREO.recruiting</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.4.0</span> aktuell: Vorstellungsgespräche mit Kalenderdatei, Zusage und Einstellung, Kommunikationsverlauf; davor Bewerbungsworkflow (0.3), Bewerbungseingang und Karriereportal (0.2), Anmeldung, Rollen und Rechte (0.1)</li>
-          <li><span class="version">0.5.0</span> Bewerberpool, Statistiken, Beteiligung, Löschkonzept und Betroffenenrechte</li>
+          <li class="aktuell"><span class="version">0.5.1</span> aktuell: Bewerberpool, Auswertungen, Beteiligung und Freigaben, Löschkonzept und Rechte der Betroffenen (0.5.0), anpassbares Karriereportal (0.5.1); davor Vorstellungsgespräche (0.4), Bewerbungsworkflow (0.3), Bewerbungseingang und Karriereportal (0.2), Anmeldung, Rollen und Rechte (0.1)</li>
           <li><span class="version">Phase 6</span> Qualitätssicherung und Abnahme, danach Freigabe für echte Bewerberdaten</li>
         </ol>
       </div>

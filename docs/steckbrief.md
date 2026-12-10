@@ -1,7 +1,7 @@
 # Steckbrief für die Projekthomepage www.vamireo.de
 
-Stand: 10.12.2026 · Grundlage: VAMIREO Version 0.37.4 (README, Handbuch und Versionshistorie
-des Produkt-Repositorys VAMIREO, das **privat** ist) sowie VAMIREO.recruiting Version 0.4.0
+Stand: 10.12.2026 · Grundlage: VAMIREO Version 0.37.5 (README, Handbuch und Versionshistorie
+des Produkt-Repositorys VAMIREO, das **privat** ist) sowie VAMIREO.recruiting Version 0.5.1
 (README, Changelog und Entwicklungsplan des Repositorys VAMIREO.recruiting)
 
 Dieser Steckbrief ist der Ausgangspunkt für die Website. Er beschreibt nur Funktionen, die es in
@@ -77,7 +77,9 @@ Entstanden für eine Werkstatt mit Kaffeerösterei – die Funktionen sind allge
 - **Etiketten** mit QR-Code; **Kamera-Scan** von QR-Codes auf Smartphone und Tablet
 - **Stücklisten** mit Versionen, Freigabe und mehrstufiger Bedarfsrechnung
 - **Einkauf**: Lieferantenkonditionen mit Preisstaffeln, **automatische Bestellvorschläge**,
-  Bestellung als PDF und per E-Mail, **Wareneingang** mit Teillieferungen und Lieferscheinablage
+  Bestellung als PDF und per E-Mail, **Wareneingang** mit Teillieferungen und Lieferscheinablage;
+  Bestellung als **Geschäftsbrief** mit Briefkopf aus den Firmendaten oder eigenem Formular,
+  neue Formular-Belegart „Bestellung“ (0.37.5)
 - **Auftragsbearbeitung**: **Angebote** (Preisfindung, Rabatte, Steuerausweis, Textbausteine,
   Geschäftsbrief nach DIN 5008 als PDF) und **Kundenaufträge** mit nachvollziehbaren Fassungen der
   Auftragsbestätigung, Versand per E-Mail
@@ -135,10 +137,10 @@ Interne Projekte und Aufgaben **ohne Klientenbezug** (z. B. Sommerfest, Tag der 
 - **Software-Info** mit Versionshistorie; Hinweis auf neue Versionen per E-Mail (optional)
 - **Handbuch** für Anwender in der Anwendung, auch als PDF
 
-### VAMIREO.recruiting – Bewerbermanagement (eigenständige Anwendung, Version 0.4.0)
+### VAMIREO.recruiting – Bewerbermanagement (eigenständige Anwendung, Version 0.5.1)
 
 Eigene Anwendung im Stil von VAMIREO: eigene Installation (Docker Compose), Datenbank, Anmeldung
-und Rechteverwaltung; **technisch nicht mit doku, erp, project oder sys verbunden**. Version 0.4.0,
+und Rechteverwaltung; **technisch nicht mit doku, erp, project oder sys verbunden**. Version 0.5.1,
 **nicht produktionsbereit**, nicht für echte Bewerberdaten freigegeben (erst nach Abnahme und Freigabe).
 
 - Stellen anlegen (formatierter Text) und veröffentlichen
@@ -157,10 +159,22 @@ und Rechteverwaltung; **technisch nicht mit doku, erp, project oder sys verbunde
   Audit-Protokoll
 - Keine automatisierte Bewertung, Auswahl oder Ablehnung; keine externen KI-Dienste
 
-Geplant: Phase 5 (0.5.0) Bewerberpool mit Einwilligung, Statistiken, Beteiligungsprozesse,
-Löschkonzept, Betroffenenrechte; Phase 6 Qualitätssicherung und Abnahme. Keine Termine.
+- Bewerberpool mit Einwilligung per Link, Schlagworten, Stellenzuordnung; Ende bei Widerruf/Ablauf (0.5.0)
+- Löschkonzept: Löschdatum je Abschlussart, tägliche Löschroutine, Löschsperren, Löschübersicht,
+  Löschnachweis ohne Personendaten (0.5.0)
+- Betroffenenrechte: Datenauskunft (ZIP), Einschränkung, vorzeitige Löschung (0.5.0)
+- Beteiligung und Freigaben je Rolle und Organisationseinheit (0.5.0)
+- Auswertungen mit Filtern, Tabellen, CSV/Excel-Export, Kleingruppenschutz (< 5) (0.5.0)
+- Audit-Protokoll mit Filter und CSV-Export (0.5.0)
+- Karriereportal anpassbar: Überschrift, Einleitung, Leistenfarbe, eigenes Portal-Logo (0.5.1)
 
-Bilder: `material/screenshots/recruiting-*.jpg`, am 10.12.2026 aus einer lokalen Testinstallation
+Geplant: Phase 6 Qualitätssicherung und Abnahme (Sicherheitsprüfung, Lasttest, Backup/Restore u. a.).
+Keine Termine.
+
+Das Karriereportal ist seit 0.5.1 der Website der ersten Einrichtung nachempfunden. Deshalb zeigt
+die Website **kein Bild des Portals** (Einrichtung wird nicht genannt, kein fremdes Design).
+
+Bilder: `material/screenshots/recruiting-*.jpg`, am 10.12.2026 (Version 0.5.1) aus einer lokalen Testinstallation
 mit erfundenen Demodaten erzeugt (Organisationsname „Musterwerkstatt gGmbH“), gesichtet.
 Logo: `material/logos/vamireo-recruiting.webp`, aus dem Originallogo nur zugeschnitten und verkleinert.
 
@@ -182,7 +196,7 @@ Logo: `material/logos/vamireo-recruiting.webp`, aus dem Originallogo nur zugesch
 
 ## 4. Stand und Reifegrad – bitte ehrlich darstellen
 
-- Aktuelle Version: **0.37.4** (Versionen 0.x = in Entwicklung)
+- Aktuelle Version: **0.37.5** (Versionen 0.x = in Entwicklung)
 - **Pilotbetrieb** auf eigenem Server ist möglich – **mit synthetischen Testdaten**.
 - **Vor dem Einsatz mit echten Klientendaten (Version 1.0.0) noch offen:** getestetes
   Backup/Restore, Zwei-Faktor-Anmeldung für Administratoren, Datenschutz-Folgenabschätzung,
