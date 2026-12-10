@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://www.vamireo.de/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/style.css?v=2">
+  <link rel="stylesheet" href="/css/style.css?v=3">
   <meta property="og:title" content="VAMIREO – Software für die Eingliederungshilfe">
   <meta property="og:description" content="Betreuungsdokumentation, Verwaltung und Warenwirtschaft in einer selbst gehosteten Anwendung.">
   <meta property="og:type" content="website">
@@ -134,6 +134,15 @@
             <h3>VAMIREO<span>.sys</span></h3>
             <p>Zentrale Verwaltung: Klienten, Benutzer, Rollen und Rechte, Organisation.</p>
             <a href="#sys">Mehr zu sys</a>
+          </li>
+        </ul>
+        <h3 class="familie-titel">Eigenständig dazu</h3>
+        <ul class="kacheln">
+          <li class="kachel kachel-recruiting">
+            <h3>VAMIREO<span>.recruiting</span></h3>
+            <p>Bewerbermanagement: Stellen, Karriereportal, Bewerberakte und Vorstellungsgespräche. Eine
+              eigene Anwendung im gleichen Stil, technisch von den vier Modulen getrennt.</p>
+            <a href="#recruiting">Mehr zu recruiting</a>
           </li>
         </ul>
       </div>
@@ -448,6 +457,72 @@
       </div>
     </section>
 
+    <!-- ========== recruiting ========== -->
+    <section id="recruiting" class="modul modul-recruiting" aria-labelledby="recruiting-titel">
+      <div class="inhalt">
+        <div class="modul-kopf">
+          <img class="modul-logo" src="/img/logos/vamireo-recruiting.webp" width="720" height="137" alt="">
+        </div>
+        <h2 id="recruiting-titel">VAMIREO.recruiting – Bewerbermanagement <span class="neu">neu</span></h2>
+        <p class="einleitung">
+          Von der Stellenausschreibung bis zur Einstellung oder Absage: Personalabteilung und Fachbereiche
+          bearbeiten Bewerbungen gemeinsam, mit klaren Zuständigkeiten und Fristen. VAMIREO.recruiting ist
+          eine <strong>eigenständige Anwendung</strong> im Stil von VAMIREO, mit eigener Installation,
+          Datenbank, Anmeldung und Rechteverwaltung. Mit doku, erp, project und sys ist sie technisch nicht verbunden.
+        </p>
+        <div class="hinweisbox" role="note">
+          <h3>Version 0.4.0, noch nicht produktionsbereit</h3>
+          <p>
+            VAMIREO.recruiting ist in Entwicklung und <strong>noch nicht für echte Bewerberdaten freigegeben</strong>.
+            Eingesetzt werden darf es erst nach erfolgreicher Abnahme und Freigabe.
+          </p>
+        </div>
+        <ul class="liste">
+          <li><strong>Stellen</strong> anlegen, mit formatiertem Text beschreiben und veröffentlichen</li>
+          <li><strong>Karriereportal</strong> für Bewerbende: Stellenangebote mit Suche, Online-Bewerbung mit Unterlagen, Virenprüfung der Dateien, Eingangsbestätigung per E-Mail, Impressum und Datenschutzhinweise</li>
+          <li><strong>Bewerbung erfassen</strong> für Bewerbungen per Post, E-Mail oder persönlich</li>
+          <li><strong>Bewerberakte</strong> mit Unterlagen, internen Notizen, freiwilligen Bewertungen (ohne Gesamtpunktzahl und ohne automatische Auswertung) und Statusverlauf</li>
+          <li><strong>Ablauf</strong>: Prüfung, Weiterleitung an Fachbereiche, Einladungs- oder Absagevorschlag, Freigabe durch die Personalabteilung; der Status wechselt erst, wenn die E-Mail an den Mailserver übergeben ist</li>
+          <li><strong>Vorstellungsgespräche</strong> mit Ort, Dauer, optionalem Videolink und internen Teilnehmenden; Einladung, Verschiebung und Absage mit <strong>Kalenderdatei</strong>; Gespräch dokumentieren, Zusage versenden, Einstellung erfassen</li>
+          <li><strong>Kommunikationsverlauf</strong> aller E-Mails an Bewerbende, E-Mail-Vorlagen mit Vorschau, Einzelnachrichten wie Zwischenbescheide</li>
+          <li><strong>Übersicht</strong> mit Kennzahlen, <strong>Liste</strong> und <strong>Tafel</strong> nach Status, <strong>Kalender</strong> mit Gesprächen und Wiedervorlagen; Fristen mit Eskalation</li>
+          <li><strong>Anmeldung</strong> mit lokalem Konto oder Active Directory, Zwei-Faktor-Anmeldung; Rollen und Rechte je Organisationseinheit, serverseitig geprüft; Audit-Protokoll</li>
+          <li>Keine automatische Bewertung, Auswahl oder Ablehnung und keine externen KI-Dienste: Entscheidungen treffen Menschen</li>
+        </ul>
+        <ul class="galerie" aria-label="Bildschirmfotos aus VAMIREO.recruiting">
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/recruiting-uebersicht.webp"><img src="/img/screens/800/recruiting-uebersicht.webp" width="1600" height="1000" loading="lazy" alt="Übersicht mit Kennzahlen zu Bewerbungen, Stellen und Gesprächen"></a>
+              <figcaption>Übersicht</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/recruiting-tafel.webp"><img src="/img/screens/800/recruiting-tafel.webp" width="1600" height="1000" loading="lazy" alt="Tafel mit Bewerbungen in Spalten nach Status"></a>
+              <figcaption>Tafel nach Status</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/recruiting-akte.webp"><img src="/img/screens/800/recruiting-akte.webp" width="1600" height="1000" loading="lazy" alt="Bewerberakte mit geplantem Vorstellungsgespräch"></a>
+              <figcaption>Bewerberakte mit Gespräch</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/recruiting-portal.webp"><img src="/img/screens/800/recruiting-portal.webp" width="1600" height="1000" loading="lazy" alt="Karriereportal mit Stellenangeboten, Suche und Arbeitsort"></a>
+              <figcaption>Karriereportal</figcaption>
+            </figure>
+          </li>
+        </ul>
+        <h3>Geplant</h3>
+        <ul class="liste">
+          <li>Bewerberpool mit Einwilligung, Statistiken, Beteiligung von Interessenvertretungen, Löschkonzept und Rechte der Betroffenen (Phase 5)</li>
+          <li>danach Qualitätssicherung und Abnahme (Phase 6)</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- ========== Werte ========== -->
     <section id="werte" aria-labelledby="werte-titel">
       <div class="inhalt">
@@ -550,6 +625,13 @@
           <li><span class="version">1.0.0</span> Freigabe für echte Klientendaten</li>
         </ol>
         <p class="klein">Reihenfolge und Inhalte der geplanten Versionen können sich ändern.</p>
+
+        <h3>VAMIREO.recruiting</h3>
+        <ol class="zeitstrahl">
+          <li class="aktuell"><span class="version">0.4.0</span> aktuell: Vorstellungsgespräche mit Kalenderdatei, Zusage und Einstellung, Kommunikationsverlauf; davor Bewerbungsworkflow (0.3), Bewerbungseingang und Karriereportal (0.2), Anmeldung, Rollen und Rechte (0.1)</li>
+          <li><span class="version">0.5.0</span> Bewerberpool, Statistiken, Beteiligung, Löschkonzept und Betroffenenrechte</li>
+          <li><span class="version">Phase 6</span> Qualitätssicherung und Abnahme, danach Freigabe für echte Bewerberdaten</li>
+        </ol>
       </div>
     </section>
 

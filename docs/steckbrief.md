@@ -1,7 +1,8 @@
 # Steckbrief für die Projekthomepage www.vamireo.de
 
-Stand: 07.12.2026 · Grundlage: VAMIREO Version 0.37.4 (README, Handbuch und Versionshistorie
-des Produkt-Repositorys VAMIREO, das **privat** ist)
+Stand: 10.12.2026 · Grundlage: VAMIREO Version 0.37.4 (README, Handbuch und Versionshistorie
+des Produkt-Repositorys VAMIREO, das **privat** ist) sowie VAMIREO.recruiting Version 0.4.0
+(README, Changelog und Entwicklungsplan des Repositorys VAMIREO.recruiting)
 
 Dieser Steckbrief ist der Ausgangspunkt für die Website. Er beschreibt nur Funktionen, die es in
 VAMIREO tatsächlich gibt. Was geplant ist, steht ausdrücklich unter „Geplant“. Offene
@@ -133,6 +134,35 @@ Interne Projekte und Aufgaben **ohne Klientenbezug** (z. B. Sommerfest, Tag der 
   in VAMIREO vergeben)
 - **Software-Info** mit Versionshistorie; Hinweis auf neue Versionen per E-Mail (optional)
 - **Handbuch** für Anwender in der Anwendung, auch als PDF
+
+### VAMIREO.recruiting – Bewerbermanagement (eigenständige Anwendung, Version 0.4.0)
+
+Eigene Anwendung im Stil von VAMIREO: eigene Installation (Docker Compose), Datenbank, Anmeldung
+und Rechteverwaltung; **technisch nicht mit doku, erp, project oder sys verbunden**. Version 0.4.0,
+**nicht produktionsbereit**, nicht für echte Bewerberdaten freigegeben (erst nach Abnahme und Freigabe).
+
+- Stellen anlegen (formatierter Text) und veröffentlichen
+- Karriereportal: Stellenangebote mit Suche, Online-Bewerbung mit Unterlagen, Virenprüfung,
+  Eingangsbestätigung per E-Mail, Impressum und Datenschutzhinweise
+- Manuelle Erfassung von Bewerbungen (Post, E-Mail, persönlich)
+- Bewerberakte mit Unterlagen, internen Notizen, freiwilligen Bewertungen (keine Gesamtpunktzahl,
+  keine automatische Auswertung), Statusverlauf
+- Ablauf: Prüfung, Weiterleitung an Fachbereiche, Einladungs-/Absagevorschlag, Freigabe; Status
+  wechselt erst nach Übergabe der E-Mail an den Mailserver
+- Vorstellungsgespräche mit Kalenderdatei (Einladung, Verschiebung, Absage), Gespräch dokumentieren,
+  Zusage, Einstellung (0.4.0)
+- Kommunikationsverlauf, E-Mail-Vorlagen mit Vorschau, Einzelnachrichten
+- Übersicht mit Kennzahlen, Liste, Tafel, Kalender, Fristen und Eskalation
+- Anmeldung lokal oder per Active Directory, Zwei-Faktor-Anmeldung, Rollen je Organisationseinheit,
+  Audit-Protokoll
+- Keine automatisierte Bewertung, Auswahl oder Ablehnung; keine externen KI-Dienste
+
+Geplant: Phase 5 (0.5.0) Bewerberpool mit Einwilligung, Statistiken, Beteiligungsprozesse,
+Löschkonzept, Betroffenenrechte; Phase 6 Qualitätssicherung und Abnahme. Keine Termine.
+
+Bilder: `material/screenshots/recruiting-*.jpg`, am 10.12.2026 aus einer lokalen Testinstallation
+mit erfundenen Demodaten erzeugt (Organisationsname „Musterwerkstatt gGmbH“), gesichtet.
+Logo: `material/logos/vamireo-recruiting.webp`, aus dem Originallogo nur zugeschnitten und verkleinert.
 
 ---
 
@@ -276,3 +306,14 @@ Tracking, ohne eingebundene Inhalte fremder Server (Schriften, Karten, Videos, C
 | 8 | **Demo**: keine öffentliche Demo, nur Bilder; Vorführung auf Anfrage per E-Mail. |
 | 9 | **Lizenz der Website**: Code GPL-3.0-or-later; Texte, Bilder, Logos © Thomas Warnecke, alle Rechte vorbehalten. |
 | 10 | **Sprache**: vorerst nur Deutsch. |
+
+### Entscheidungen vom 10.12.2026 (VAMIREO.recruiting)
+
+| Nr. | Entscheidung |
+| --- | --- |
+| 11 | **VAMIREO.recruiting auf die Website**: ja. Die Arbeit ist von Thomas Warnecke; Darstellung unter GPL-3.0-or-later, © Thomas Warnecke. |
+| 12 | **Einrichtung**: wird auch bei recruiting nicht genannt; die Bilder zeigen „Musterwerkstatt gGmbH“. |
+| 13 | **Quellcode**: kein Link auf das Repository VAMIREO.recruiting. |
+| 14 | **Bildschirmfotos**: selbst erzeugt aus einer lokalen Testinstallation mit erfundenen Demodaten. |
+| 15 | **Logo**: Originallogo nur beschnitten (weißer Rand) und verkleinert, sonst unverändert. |
+| 16 | **Darstellung**: eigenständige Anwendung, technisch getrennt, optisch im gleichen Stil wie VAMIREO. |

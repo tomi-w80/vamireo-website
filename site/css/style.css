@@ -18,6 +18,8 @@
   --project-akzent: #3ee0c8;
   --sys: #0c2c52;
   --sys-akzent: #66b2ff;
+  --recruiting: #124249;
+  --recruiting-akzent: #5ee5df;
 
   --hinweis-hg: #fff6e0;
   --hinweis-rand: #b26a00;
@@ -439,6 +441,11 @@ section.hell {
 .kachel-erp { background: var(--erp); --akzent: var(--erp-akzent); }
 .kachel-project { background: var(--project); --akzent: var(--project-akzent); }
 .kachel-sys { background: var(--sys); --akzent: var(--sys-akzent); }
+.kachel-recruiting { background: var(--recruiting); --akzent: var(--recruiting-akzent); }
+
+.familie-titel {
+  margin: 2.5rem 0 0;
+}
 
 /* ---------- Module im Detail ---------- */
 
@@ -450,6 +457,7 @@ section.hell {
 .modul-erp { --modulfarbe: var(--erp); }
 .modul-project { --modulfarbe: var(--project); }
 .modul-sys { --modulfarbe: var(--sys); }
+.modul-recruiting { --modulfarbe: var(--recruiting); }
 
 .modul-kopf {
   display: flex;
